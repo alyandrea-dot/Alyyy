@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Aly Sining</title>
+
+<style>
+
+/* ===================================
+   ALY SINING
+   PART 1
+   Basic Styles
+=================================== */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+background:#F7F3E9;
+overflow-x:hidden;
+}
+
+section{
+width:100%;
+min-height:100vh;
+display:none;
+padding:25px;
+position:relative;
+}
+
+section.active{
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+animation:fade .6s ease;
+}
+
+@keyframes fade{
+
+from{
+opacity:0;
+transform:translateY(25px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+
+/* Background Decorations */
+
+.background{
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+opacity:.08;
+pointer-events:none;
+background-image:
+radial-gradient(circle,#ffcf55 2px,transparent 2px),
+radial-gradient(circle,#7f4b22 2px,transparent 2px);
+background-size:80px 80px;
+background-position:0 0,40px 40px;
+}
+
+/* Logo */
+
+.logo{
+width:220px;
+max-width:80%;
+margin-bottom:20px;
+}
+
+h1{
+color:#6B3A16;
+font-size:45px;
+text-align:center;
+margin-bottom:10px;
+}
+
+h2{
+color:#6B3A16;
+margin-bottom:15px;
+text-align:center;
+}
+
+p{
+max-width:700px;
+text-align:center;
+line-height:1.8;
+font-size:18px;
+color:#4d3b2c;
+margin-bottom:18px;
+}
+
+button{
+
+background:#F2A900;
+border:none;
+padding:15px 35px;
+font-size:18px;
+font-weight:bold;
+border-radius:50px;
+cursor:pointer;
+margin-top:20px;
+transition:.3s;
+
+}
+
+button:hover{
+
+transform:scale(1.05);
+
+}
+
+footer{
+
+margin-top:40px;
+font-size:15px;
+color:#6B3A16;
+
+}
+
+/* Coloring Area */
+
+#canvas-area{
+
+width:100%;
+max-width:700px;
+background:white;
+padding:20px;
+border-radius:20px;
+box-shadow:0 5px 15px rgba(0,0,0,.15);
+margin-top:20px;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- ===========================
+SECTION 1
+WELCOME
+=========================== -->
+
+<section id="home" class="active">
+
+<div class="background"></div>
+
+<!-- Replace logo.png with your logo -->
+<img src="logo.png" class="logo">
+
+<h1>Aly Sining</h1>
+
+<p>
+Bringing Bicol's Culture to Life Through Color
+</p>
+
+<button onclick="nextSection('intro')">
+
+🎨 Start Adventure
+
+</button>
+
+<footer>
+
+Made with ❤️ for young Bicolano artists
+
+</footer>
+
+</section>
+
+<!-- ===========================
+SECTION 2
+INTRODUCTION
+=========================== -->
+
+<section id="intro">
+
+<div class="background"></div>
+
+<h2>
+
+👋 Hello, Little Artist!
+
+</h2>
+
+<p>
+
+Welcome to <strong>Aly Sining!</strong>
+
+</p>
+
+<p>
+
+Today we're going on a colorful adventure!
+
+You'll get to color one of Bicol's most famous landmarks while learning something new about our beautiful region.
+
+</p>
+
+<p>
+
+Parents and guardians are also welcome!
+
+Coloring together helps children develop creativity, imagination, and fine motor skills while discovering the beauty of Bicol.
+
+</p>
+
+<button onclick="nextSection('coloring')">
+
+🌋 Let's Color!
+
+</button>
+
+</section>
+
+<!-- ===========================
+SECTION 3
+COLORING PAGE
+=========================== -->
+
+<section id="coloring">
+
+<div class="background"></div>
+
+<h2>
+
+🎨 Color Mayon Volcano
+
+</h2>
+
+<p>
+
+Tap a color below, then tap parts of the drawing to color them!
+
+</p>
+
+<div id="canvas-area">
+
+<!--
+PART 2 WILL CONTINUE HERE.
+
+The SVG Mayon Volcano drawing,
+color palette,
+Undo,
+Eraser,
+Clear,
+Save as PNG,
+and "I'm Done!" button
+will be added in Part 2.
+-->
+
+</div>
+
+</section>

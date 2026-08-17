@@ -253,17 +253,174 @@ Tap a color below, then tap parts of the drawing to color them!
 <div id="canvas-area">
 
 <!--
-PART 2 WILL CONTINUE HERE.
+<h3 style="text-align:center;color:#6B3A16;margin-bottom:20px;">
+🌋 Mayon Volcano
+</h3>
 
-The SVG Mayon Volcano drawing,
-color palette,
-Undo,
-Eraser,
-Clear,
-Save as PNG,
-and "I'm Done!" button
-will be added in Part 2.
--->
+<svg id="mayonSVG"
+     viewBox="0 0 500 500"
+     width="100%"
+     height="420">
+
+<!-- Sky -->
+<rect id="sky"
+x="0"
+y="0"
+width="500"
+height="500"
+fill="white"
+stroke="#444"
+stroke-width="2"/>
+
+<!-- Sun -->
+<circle id="sun"
+cx="420"
+cy="80"
+r="40"
+fill="white"
+stroke="#444"
+stroke-width="2"/>
+
+<!-- Cloud Left -->
+<ellipse id="cloud1"
+cx="120"
+cy="90"
+rx="45"
+ry="25"
+fill="white"
+stroke="#444"
+stroke-width="2"/>
+
+<ellipse
+id="cloud2"
+cx="160"
+cy="90"
+rx="45"
+ry="25"
+fill="white"
+stroke="#444"
+stroke-width="2"/>
+
+<!-- Volcano -->
+<polygon
+id="volcano"
+points="
+80,350
+250,120
+420,350"
+fill="white"
+stroke="#444"
+stroke-width="3"/>
+
+<!-- Snow -->
+<polygon
+id="snow"
+points="
+220,160
+250,120
+280,160
+250,180"
+fill="white"
+stroke="#444"
+stroke-width="2"/>
+
+<!-- Grass -->
+<rect
+id="grass"
+x="0"
+y="350"
+width="500"
+height="150"
+fill="white"
+stroke="#444"
+stroke-width="2"/>
+
+</svg>
+
+<h3 style="margin-top:25px;">
+🎨 Choose a Color
+</h3>
+
+<div id="palette"
+style="
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:12px;
+margin:20px 0;
+">
+
+<button class="color"
+style="background:#ff0000;width:45px;height:45px;border-radius:50%;"
+data-color="#ff0000"></button>
+
+<button class="color"
+style="background:#ff9900;width:45px;height:45px;border-radius:50%;"
+data-color="#ff9900"></button>
+
+<button class="color"
+style="background:#ffff00;width:45px;height:45px;border-radius:50%;"
+data-color="#ffff00"></button>
+
+<button class="color"
+style="background:#00cc44;width:45px;height:45px;border-radius:50%;"
+data-color="#00cc44"></button>
+
+<button class="color"
+style="background:#0099ff;width:45px;height:45px;border-radius:50%;"
+data-color="#0099ff"></button>
+
+<button class="color"
+style="background:#9933ff;width:45px;height:45px;border-radius:50%;"
+data-color="#9933ff"></button>
+
+<button class="color"
+style="background:#8B4513;width:45px;height:45px;border-radius:50%;"
+data-color="#8B4513"></button>
+
+<button class="color"
+style="background:#000000;width:45px;height:45px;border-radius:50%;"
+data-color="#000000"></button>
+
+<button class="color"
+style="background:#ffffff;width:45px;height:45px;border:2px solid #999;border-radius:50%;"
+data-color="#ffffff"></button>
+
+</div>
+
+<div
+style="
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:15px;
+margin-top:20px;
+">
+
+<button id="undoBtn">
+↩ Undo
+</button>
+
+<button id="eraserBtn">
+🧽 Eraser
+</button>
+
+<button id="clearBtn">
+🗑 Clear All
+</button>
+
+<button id="saveBtn">
+💾 Save PNG
+</button>
+
+</div>
+
+<div style="text-align:center;margin-top:30px;">
+
+<button id="doneBtn">
+
+✅ I'm Done!
+
+</button>
 
 </div>
 
